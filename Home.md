@@ -19,3 +19,23 @@
 * object
 * Math.ceil(5.5)
 * undefined
+
+### If x = NaN, what does x + 1 evaluate to?
+* 1
+* Undefined
+* **NaN**
+* 2
+
+
+### What does the following code evaluate to?
+`"abc" == new String("abc")`
+* throws an error
+* **True**
+* "abc"
+* False
+
+### How do you access a property of an object?
+* `objectName.getProperty('propertyName')`
+* `objectName('propertyName')`
+* `objectName.propertyName`
+* `objectName.propertyName();`
