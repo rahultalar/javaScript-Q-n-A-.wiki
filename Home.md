@@ -37,5 +37,13 @@
 ### How do you access a property of an object?
 * `objectName.getProperty('propertyName')`
 * `objectName('propertyName')`
-* `objectName.propertyName`
+* **`objectName.propertyName`**
 * `objectName.propertyName();`
+
+### Which statement would combine the following two arrays into a single new array?
+` var a = ["a", "b", "c"];`
+ `var b = ["d", "e", "f"];`
+* var c = a.push() + b.push();
+* var c = b.join(a);
+* var c = a.join(b);
+* **var c = a.concat(b);**
